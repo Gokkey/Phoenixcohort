@@ -1,2 +1,2 @@
-# Phoenixcohort
-My PhoenixCohort backend projects
+# BankingApp
+My BankingApp backend projects
